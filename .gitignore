@@ -31,7 +31,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
 
 # vercel
 .vercel
@@ -45,3 +44,4 @@ check_blogs.js
 check_post.js
 fix_index.js
 repro_error.js
+config.bat
